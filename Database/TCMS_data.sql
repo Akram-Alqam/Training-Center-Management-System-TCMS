@@ -92,5 +92,3 @@ INSERT [dbo].[Payments] ([PaymentId], [PaymentDate], [Amount], [RegistrationId])
 GO
 SET IDENTITY_INSERT [dbo].[Payments] OFF
 GO
-INSERT [dbo].[__EFMigrationsHistory] ([MigrationId], [ProductVersion]) VALUES (N'20261225011000_InitialCreate', N'10.0.0')
-GO
