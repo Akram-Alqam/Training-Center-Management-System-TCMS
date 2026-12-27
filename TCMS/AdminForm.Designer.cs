@@ -129,7 +129,7 @@
             MaximizeBox = false;
             Name = "AdminForm";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "TCMS - Admin";
+            Text = "Admin";
             Load += AdminForm_Load;
             ResumeLayout(false);
             PerformLayout();

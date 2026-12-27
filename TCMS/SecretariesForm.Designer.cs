@@ -190,7 +190,7 @@
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             Name = "SecretariesForm";
-            Text = "TCMS - Secretaries";
+            Text = "Secretaries";
             Load += SecretariesForm_Load;
             ((System.ComponentModel.ISupportInitialize)dgvSecretaries).EndInit();
             ResumeLayout(false);

@@ -44,7 +44,7 @@
             // 
             // txtTraineeId
             // 
-            txtTraineeId.Location = new Point(726, 69);
+            txtTraineeId.Location = new Point(814, 99);
             txtTraineeId.Name = "txtTraineeId";
             txtTraineeId.Size = new Size(200, 27);
             txtTraineeId.TabIndex = 0;
@@ -53,30 +53,35 @@
             // 
             cmbCourse.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbCourse.FormattingEnabled = true;
-            cmbCourse.Location = new Point(723, 125);
+            cmbCourse.Location = new Point(811, 144);
             cmbCourse.Name = "cmbCourse";
             cmbCourse.Size = new Size(200, 28);
             cmbCourse.TabIndex = 1;
             // 
             // txtAmount
             // 
-            txtAmount.Location = new Point(723, 182);
+            txtAmount.Location = new Point(811, 192);
             txtAmount.Name = "txtAmount";
-            txtAmount.Size = new Size(203, 27);
+            txtAmount.Size = new Size(200, 27);
             txtAmount.TabIndex = 2;
             // 
             // btnAddPayment
             // 
+            btnAddPayment.BackColor = Color.LightGray;
+            btnAddPayment.FlatStyle = FlatStyle.Flat;
+            btnAddPayment.Font = new Font("Segoe UI", 10.8F);
+            btnAddPayment.ForeColor = Color.Black;
             btnAddPayment.Location = new Point(770, 255);
             btnAddPayment.Name = "btnAddPayment";
-            btnAddPayment.Size = new Size(94, 29);
+            btnAddPayment.Size = new Size(141, 40);
             btnAddPayment.TabIndex = 3;
             btnAddPayment.Text = "Add";
-            btnAddPayment.UseVisualStyleBackColor = true;
+            btnAddPayment.UseVisualStyleBackColor = false;
             btnAddPayment.Click += btnAddPayment_Click;
             // 
             // dgvPayments
             // 
+            dgvPayments.BackgroundColor = Color.White;
             dgvPayments.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvPayments.Location = new Point(12, 34);
             dgvPayments.Name = "dgvPayments";
@@ -87,7 +92,7 @@
             // lblTraineeId
             // 
             lblTraineeId.AutoSize = true;
-            lblTraineeId.Location = new Point(953, 76);
+            lblTraineeId.Location = new Point(712, 99);
             lblTraineeId.Name = "lblTraineeId";
             lblTraineeId.Size = new Size(74, 20);
             lblTraineeId.TabIndex = 5;
@@ -96,7 +101,7 @@
             // lblAmount
             // 
             lblAmount.AutoSize = true;
-            lblAmount.Location = new Point(962, 189);
+            lblAmount.Location = new Point(712, 192);
             lblAmount.Name = "lblAmount";
             lblAmount.Size = new Size(62, 20);
             lblAmount.TabIndex = 6;
@@ -104,12 +109,16 @@
             // 
             // btnShowPayments
             // 
+            btnShowPayments.BackColor = Color.LightGray;
+            btnShowPayments.FlatStyle = FlatStyle.Flat;
+            btnShowPayments.Font = new Font("Segoe UI", 10.8F);
+            btnShowPayments.ForeColor = Color.Black;
             btnShowPayments.Location = new Point(770, 301);
             btnShowPayments.Name = "btnShowPayments";
             btnShowPayments.Size = new Size(141, 37);
             btnShowPayments.TabIndex = 7;
             btnShowPayments.Text = "Show payments";
-            btnShowPayments.UseVisualStyleBackColor = true;
+            btnShowPayments.UseVisualStyleBackColor = false;
             btnShowPayments.Click += btnShowPayments_Click;
             // 
             // lblFee
@@ -143,7 +152,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1049, 538);
+            ClientSize = new Size(1151, 597);
             Controls.Add(lblRemaining);
             Controls.Add(lblPaid);
             Controls.Add(lblFee);

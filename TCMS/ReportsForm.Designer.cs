@@ -48,6 +48,7 @@
             // dgvReport
             // 
             dgvReport.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvReport.BackgroundColor = Color.White;
             dgvReport.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvReport.Location = new Point(12, 12);
             dgvReport.Name = "dgvReport";
@@ -60,7 +61,7 @@
             // 
             btnPaymentsTotal.Location = new Point(666, 163);
             btnPaymentsTotal.Name = "btnPaymentsTotal";
-            btnPaymentsTotal.Size = new Size(196, 42);
+            btnPaymentsTotal.Size = new Size(196, 39);
             btnPaymentsTotal.TabIndex = 2;
             btnPaymentsTotal.Text = "Payments per course";
             btnPaymentsTotal.UseVisualStyleBackColor = true;
@@ -70,7 +71,7 @@
             // 
             btnTopCourse.Location = new Point(666, 226);
             btnTopCourse.Name = "btnTopCourse";
-            btnTopCourse.Size = new Size(196, 41);
+            btnTopCourse.Size = new Size(196, 39);
             btnTopCourse.TabIndex = 3;
             btnTopCourse.Text = "Most registered course";
             btnTopCourse.UseVisualStyleBackColor = true;
@@ -80,13 +81,13 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(928, 580);
+            ClientSize = new Size(970, 522);
             Controls.Add(btnTopCourse);
             Controls.Add(btnPaymentsTotal);
             Controls.Add(dgvReport);
             Controls.Add(btnTraineesCount);
             Name = "ReportsForm";
-            Text = "ReportsForm";
+            Text = "Reports";
             Load += ReportsForm_Load;
             ((System.ComponentModel.ISupportInitialize)dgvReport).EndInit();
             ResumeLayout(false);

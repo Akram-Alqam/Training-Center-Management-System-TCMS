@@ -38,62 +38,85 @@
             // 
             // btnLogout
             // 
-            btnLogout.Location = new Point(80, 286);
+            btnLogout.BackColor = Color.LightGray;
+            btnLogout.FlatStyle = FlatStyle.Flat;
+            btnLogout.ForeColor = Color.Black;
+            btnLogout.Location = new Point(283, 335);
             btnLogout.Name = "btnLogout";
             btnLogout.Size = new Size(171, 29);
             btnLogout.TabIndex = 0;
             btnLogout.Text = "Logout";
-            btnLogout.UseVisualStyleBackColor = true;
+            btnLogout.UseVisualStyleBackColor = false;
             btnLogout.Click += btnLogout_Click;
             // 
             // btnTrainees
             // 
-            btnTrainees.Location = new Point(80, 27);
+            btnTrainees.BackColor = Color.LightGray;
+            btnTrainees.FlatStyle = FlatStyle.Flat;
+            btnTrainees.Font = new Font("Segoe UI", 10.8F);
+            btnTrainees.ForeColor = Color.Black;
+            btnTrainees.Location = new Point(283, 38);
             btnTrainees.Name = "btnTrainees";
             btnTrainees.Size = new Size(171, 36);
             btnTrainees.TabIndex = 1;
             btnTrainees.Text = "Trainees";
-            btnTrainees.UseVisualStyleBackColor = true;
+            btnTrainees.UseVisualStyleBackColor = false;
             btnTrainees.Click += btnTrainees_Click;
             // 
             // btnGroups
             // 
-            btnGroups.Location = new Point(80, 93);
+            btnGroups.BackColor = Color.LightGray;
+            btnGroups.FlatStyle = FlatStyle.Flat;
+            btnGroups.Font = new Font("Segoe UI", 10.8F);
+            btnGroups.ForeColor = Color.Black;
+            btnGroups.Location = new Point(283, 105);
             btnGroups.Name = "btnGroups";
-            btnGroups.Size = new Size(171, 32);
+            btnGroups.Size = new Size(171, 36);
             btnGroups.TabIndex = 2;
             btnGroups.Text = "Training groups";
-            btnGroups.UseVisualStyleBackColor = true;
+            btnGroups.UseVisualStyleBackColor = false;
             btnGroups.Click += btnGroups_Click;
             // 
             // btnRegistrations
             // 
-            btnRegistrations.Location = new Point(80, 143);
+            btnRegistrations.BackColor = Color.LightGray;
+            btnRegistrations.FlatStyle = FlatStyle.Flat;
+            btnRegistrations.Font = new Font("Segoe UI", 10.8F);
+            btnRegistrations.ForeColor = Color.Black;
+            btnRegistrations.Location = new Point(283, 157);
             btnRegistrations.Name = "btnRegistrations";
-            btnRegistrations.Size = new Size(159, 32);
+            btnRegistrations.Size = new Size(171, 36);
             btnRegistrations.TabIndex = 3;
             btnRegistrations.Text = "Registrations";
-            btnRegistrations.UseVisualStyleBackColor = true;
+            btnRegistrations.UseVisualStyleBackColor = false;
             btnRegistrations.Click += btnRegistrations_Click;
             // 
             // btnAllocation
             // 
-            btnAllocation.Location = new Point(80, 190);
+            btnAllocation.BackColor = Color.LightGray;
+            btnAllocation.FlatStyle = FlatStyle.Flat;
+            btnAllocation.Font = new Font("Segoe UI", 10.8F);
+            btnAllocation.ForeColor = Color.Black;
+            btnAllocation.Location = new Point(283, 214);
             btnAllocation.Name = "btnAllocation";
-            btnAllocation.Size = new Size(159, 29);
+            btnAllocation.Size = new Size(171, 36);
             btnAllocation.TabIndex = 4;
             btnAllocation.Text = "Allocation";
-            btnAllocation.UseVisualStyleBackColor = true;
+            btnAllocation.UseVisualStyleBackColor = false;
             btnAllocation.Click += btnAllocation_Click;
             // 
             // btnPayments
             // 
-            btnPayments.Location = new Point(80, 235);
+            btnPayments.BackColor = Color.LightGray;
+            btnPayments.FlatStyle = FlatStyle.Flat;
+            btnPayments.Font = new Font("Segoe UI", 10.8F);
+            btnPayments.ForeColor = Color.Black;
+            btnPayments.Location = new Point(283, 258);
             btnPayments.Name = "btnPayments";
-            btnPayments.Size = new Size(159, 29);
+            btnPayments.Size = new Size(171, 36);
             btnPayments.TabIndex = 5;
             btnPayments.Text = "Payments";
-            btnPayments.UseVisualStyleBackColor = true;
+            btnPayments.UseVisualStyleBackColor = false;
             btnPayments.Click += btnPayments_Click;
             // 
             // SecretaryForm

@@ -51,7 +51,7 @@
             // 
             // txtName
             // 
-            txtName.Location = new Point(658, 45);
+            txtName.Location = new Point(709, 31);
             txtName.Name = "txtName";
             txtName.Size = new Size(188, 27);
             txtName.TabIndex = 0;
@@ -60,7 +60,7 @@
             // lblName
             // 
             lblName.AutoSize = true;
-            lblName.Location = new Point(709, 22);
+            lblName.Location = new Point(628, 34);
             lblName.Name = "lblName";
             lblName.Size = new Size(49, 20);
             lblName.TabIndex = 1;
@@ -69,7 +69,7 @@
             // lblAddress
             // 
             lblAddress.AutoSize = true;
-            lblAddress.Location = new Point(709, 89);
+            lblAddress.Location = new Point(628, 81);
             lblAddress.Name = "lblAddress";
             lblAddress.Size = new Size(62, 20);
             lblAddress.TabIndex = 2;
@@ -77,7 +77,7 @@
             // 
             // txtAddress
             // 
-            txtAddress.Location = new Point(658, 112);
+            txtAddress.Location = new Point(709, 74);
             txtAddress.Name = "txtAddress";
             txtAddress.Size = new Size(188, 27);
             txtAddress.TabIndex = 3;
@@ -85,7 +85,7 @@
             // lblPhone
             // 
             lblPhone.AutoSize = true;
-            lblPhone.Location = new Point(709, 148);
+            lblPhone.Location = new Point(628, 125);
             lblPhone.Name = "lblPhone";
             lblPhone.Size = new Size(50, 20);
             lblPhone.TabIndex = 5;
@@ -93,7 +93,8 @@
             // 
             // btnAdd
             // 
-            btnAdd.Location = new Point(877, 81);
+            btnAdd.FlatStyle = FlatStyle.Flat;
+            btnAdd.Location = new Point(921, 65);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(104, 36);
             btnAdd.TabIndex = 6;
@@ -104,6 +105,7 @@
             // dgvTrainees
             // 
             dgvTrainees.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvTrainees.BackgroundColor = Color.White;
             dgvTrainees.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvTrainees.Location = new Point(12, 12);
             dgvTrainees.Name = "dgvTrainees";
@@ -114,7 +116,7 @@
             // 
             // txtPhone
             // 
-            txtPhone.Location = new Point(658, 171);
+            txtPhone.Location = new Point(709, 118);
             txtPhone.Name = "txtPhone";
             txtPhone.Size = new Size(188, 27);
             txtPhone.TabIndex = 8;
@@ -131,6 +133,7 @@
             // 
             // btnSearch
             // 
+            btnSearch.FlatStyle = FlatStyle.Flat;
             btnSearch.Location = new Point(684, 213);
             btnSearch.Name = "btnSearch";
             btnSearch.Size = new Size(104, 34);
@@ -141,7 +144,8 @@
             // 
             // btnUpdate
             // 
-            btnUpdate.Location = new Point(877, 140);
+            btnUpdate.FlatStyle = FlatStyle.Flat;
+            btnUpdate.Location = new Point(921, 118);
             btnUpdate.Name = "btnUpdate";
             btnUpdate.Size = new Size(104, 36);
             btnUpdate.TabIndex = 11;
@@ -167,9 +171,10 @@
             // 
             // btnSearchName
             // 
+            btnSearchName.FlatStyle = FlatStyle.Flat;
             btnSearchName.Location = new Point(684, 269);
             btnSearchName.Name = "btnSearchName";
-            btnSearchName.Size = new Size(104, 29);
+            btnSearchName.Size = new Size(104, 34);
             btnSearchName.TabIndex = 13;
             btnSearchName.Text = "Filter";
             btnSearchName.UseVisualStyleBackColor = true;
@@ -184,6 +189,7 @@
             // 
             // btnShowCourses
             // 
+            btnShowCourses.FlatStyle = FlatStyle.Flat;
             btnShowCourses.Location = new Point(747, 526);
             btnShowCourses.Name = "btnShowCourses";
             btnShowCourses.Size = new Size(167, 29);
@@ -194,6 +200,7 @@
             // 
             // dgvTraineeCourses
             // 
+            dgvTraineeCourses.BackgroundColor = Color.White;
             dgvTraineeCourses.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvTraineeCourses.Location = new Point(658, 322);
             dgvTraineeCourses.Name = "dgvTraineeCourses";
@@ -224,7 +231,7 @@
             Controls.Add(lblName);
             Controls.Add(txtName);
             Name = "TraineesForm";
-            Text = "TraineesForm";
+            Text = "Trainees";
             Load += TraineesForm_Load;
             ((System.ComponentModel.ISupportInitialize)dgvTrainees).EndInit();
             ((System.ComponentModel.ISupportInitialize)dgvTraineeCourses).EndInit();

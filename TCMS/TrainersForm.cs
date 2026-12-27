@@ -99,27 +99,33 @@ namespace TCMS
 
         private void btnUpdate_Click(object sender, EventArgs e)
         {
-            if (selectedId == 0) {
+            if (selectedId == 0)
+            {
                 MessageBox.Show("Please select a trainer to update.");
                 return;
             }
-            if (txtName.Text == "") {
+            if (txtName.Text == "")
+            {
                 MessageBox.Show("Please fill in Name field.");
                 return;
             }
-            else if (txtAddress.Text == "") {
+            else if (txtAddress.Text == "")
+            {
                 MessageBox.Show("Please fill in Address field.");
                 return;
             }
-            else if (txtSalary.Text == "") {
+            else if (txtSalary.Text == "")
+            {
                 MessageBox.Show("Please fill in Salary field.");
                 return;
             }
             decimal salary;
-            try {
+            try
+            {
                 salary = decimal.Parse(txtSalary.Text);
             }
-            catch (FormatException ex) {
+            catch (FormatException ex)
+            {
                 MessageBox.Show("Please enter a valid salary.");
                 return;
             }
@@ -142,7 +148,8 @@ namespace TCMS
         {
             TcmsContext tcmsContext = new TcmsContext();
             var result = tcmsContext.Trainers.Where(t => t.Name.Contains(txtSearchName.Text)).ToList();
-            if (result.Count() == 0) {
+            if (result.Count() == 0)
+            {
                 MessageBox.Show("No trainers found with the specified name.");
                 return;
             }
@@ -151,14 +158,16 @@ namespace TCMS
 
         private void btnDelete_Click(object sender, EventArgs e)
         {
-            if (selectedId == 0) { 
+            if (selectedId == 0)
+            {
                 MessageBox.Show("Please select a trainer to delete.");
                 return;
             }
             TcmsContext tcmsContext = new TcmsContext();
             Trainer trainer = tcmsContext.Trainers.Where(t => t.Id == selectedId).Single();
             tcmsContext.Entry(trainer).Collection(t => t.Courses).Load();
-            if (trainer.Courses.Count() > 0) {
+            if (trainer.Courses.Count() > 0)
+            {
                 MessageBox.Show("Cannot delete trainer with assigned courses.");
                 return;
             }
@@ -175,7 +184,8 @@ namespace TCMS
 
         private void btnShowCourses_Click(object sender, EventArgs e)
         {
-            if (selectedId == 0) {
+            if (selectedId == 0)
+            {
                 MessageBox.Show("Please select a trainer first.");
                 return;
             }
@@ -183,7 +193,12 @@ namespace TCMS
             Trainer trainer = tcmsContext.Trainers.Where(t => t.Id == selectedId).Single();
             tcmsContext.Entry(trainer).Collection(t => t.Courses).Load();
             dgvCourses.DataSource = trainer.Courses.Select(c => new { c.Title, c.Description, c.Fee }).ToList();
-            
+
+        }
+
+        private void lblId_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
