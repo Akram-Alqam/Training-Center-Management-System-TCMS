@@ -120,7 +120,7 @@
             lblCourse.AutoSize = true;
             lblCourse.BackColor = Color.LightGray;
             lblCourse.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblCourse.Location = new Point(333, 85);
+            lblCourse.Location = new Point(393, 88);
             lblCourse.Margin = new Padding(4, 0, 4, 0);
             lblCourse.Name = "lblCourse";
             lblCourse.Size = new Size(111, 41);
