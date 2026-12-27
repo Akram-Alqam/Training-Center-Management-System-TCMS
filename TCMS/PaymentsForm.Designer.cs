@@ -165,7 +165,7 @@
             Controls.Add(cmbCourse);
             Controls.Add(txtTraineeId);
             Name = "PaymentsForm";
-            Text = "PaymentsForm";
+            Text = "Payments";
             Load += PaymentsForm_Load;
             ((System.ComponentModel.ISupportInitialize)dgvPayments).EndInit();
             ResumeLayout(false);

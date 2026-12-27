@@ -49,5 +49,10 @@ namespace TCMS
             PaymentsForm paymentsForm = new PaymentsForm();
             paymentsForm.ShowDialog();
         }
+
+        private void SecretaryForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

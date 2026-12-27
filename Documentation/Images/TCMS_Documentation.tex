@@ -1,0 +1,131 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,graphicx,fancyhdr,tocloft,tabularx,booktabs,enumitem,float,tikz,caption}
+\usepackage[table]{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{head}{HTML}{1F497D}
+\pagestyle{fancy}\fancyhf{}
+\lhead{Visual Programming Report}\rhead{Training Center Management System}\rfoot{Page \thepage}
+\setlist{nosep,leftmargin=1.5em}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\newcommand{\shot}[2]{\begin{figure}[H]\centering\includegraphics[width=.74\linewidth,height=.36\textheight,keepaspectratio]{#1}\caption{#2}\end{figure}}
+\begin{document}
+\begin{titlepage}\centering
+\includegraphics[width=3.2cm]{logo.png}\par\vspace{.6cm}
+Palestine Polytechnic University\par
+College of Information Technology and Computer Engineering\par
+Computer Science\par\vspace{2cm}
+{\large\bfseries Visual Programming 2026\par}\vspace{.4cm}
+{\LARGE\bfseries Training Center Management System\par}\vspace{2cm}
+Prepared by:\par\vspace{.3cm} Akram Alqam\par\vspace{1.6cm}
+Supervisor:\par\vspace{.3cm} Dr. Ezdehar Jawabreh\par\vfill
+December 2026
+\end{titlepage}
+\setcounter{page}{1}
+\tableofcontents
+\newpage
+
+\section{Introduction}
+The Training Center Management System (TCMS) is a desktop application that manages the daily work of a training center. It replaces manual records with one database that holds secretaries, trainers, trainees, courses, training groups, registrations and payments. The system has two users: the \textbf{Admin} and the \textbf{Secretary}.
+
+\section{Requirements}
+\subsection{Functional Requirements}
+\textbf{Admin}
+\begin{itemize}
+\item Add, update, search and view secretaries.
+\item Add, update, search and delete trainers, and view their courses.
+\item Add, update, search and delete courses, and assign a trainer to each course.
+\item View reports: trainees per course, payments per course and the most registered course.
+\end{itemize}
+\textbf{Secretary}
+\begin{itemize}
+\item Add, update and search trainees, and view their courses.
+\item Create and update training groups.
+\item Register trainees in courses.
+\item Assign trainees to groups and remove them.
+\item Record payments and follow the remaining balance.
+\end{itemize}
+\subsection{Business Rules}
+\begin{itemize}
+\item A secretary username cannot be repeated.
+\item A trainee cannot register in the same course twice.
+\item A trainee can join only one group per course.
+\item A payment cannot be more than the remaining balance.
+\item A trainer who has courses cannot be deleted.
+\item A course that has registrations or groups cannot be deleted.
+\end{itemize}
+\subsection{Non-Functional Requirements}
+\begin{itemize}
+\item Simple and clear user interface.
+\item Input validation with clear messages.
+\item Data is stored permanently in SQL Server.
+\end{itemize}
+
+\section{System Design}
+\subsection{Architecture}
+The Windows Forms screens use Entity Framework Core (Code First) to read and write the SQL Server database.
+\begin{figure}[H]\centering
+\begin{tikzpicture}[box/.style={draw=head,thick,rounded corners,fill=head!8,align=center,minimum width=3.6cm,minimum height=1.3cm},>={Stealth}]
+\node[box](a){Windows Forms\\(user interface)};
+\node[box,right=1cm of a](b){EF Core\\(TcmsContext)};
+\node[box,right=1cm of b](c){SQL Server\\(database)};
+\draw[<->,thick](a)--(b);\draw[<->,thick](b)--(c);
+\end{tikzpicture}
+\caption{System architecture}
+\end{figure}
+\subsection{Data Model}
+\begin{itemize}
+\item \textbf{Inheritance:} Secretary, Trainer and Trainee inherit from User. They are stored in one table (Table Per Hierarchy).
+\item \textbf{One-to-many:} a trainer teaches many courses; a course has many groups.
+\item \textbf{Many-to-many with a class:} trainees and courses are linked by Registration, which has many payments.
+\item \textbf{Many-to-many without a class:} trainees and training groups.
+\end{itemize}
+\subsection{Techniques Used}
+\begin{itemize}
+\item \textbf{Eager loading} (\texttt{Include}, \texttt{ThenInclude}) in the reports.
+\item \textbf{Explicit loading} (\texttt{Load}) before deleting a course.
+\item \textbf{LINQ} (\texttt{Where}, \texttt{Any}, \texttt{Contains}, \texttt{Count}, \texttt{Sum}) for searching and totals.
+\end{itemize}
+
+\section{User Interface}
+\shot{login.png}{Login screen}
+\shot{admin.png}{Admin screen}
+\shot{trainers.png}{Trainers and their courses}
+\shot{courses.png}{Courses management}
+\shot{reports.png}{Reports}
+\shot{secretary.png}{Secretary screen}
+\shot{trainees.png}{Trainees and their courses}
+\shot{allocation.png}{Group allocation}
+\shot{payments.png}{Payments and remaining balance}
+
+\section{Test Cases}
+\renewcommand{\arraystretch}{1.35}
+\rowcolors{2}{gray!10}{white}
+\begin{tabularx}{\linewidth}{>{\raggedright}p{3.6cm}>{\raggedright}X>{\raggedright\arraybackslash}p{4.6cm}}
+\rowcolor{head}\color{white}\bfseries Test & \color{white}\bfseries Steps & \color{white}\bfseries Expected result\\
+Wrong login & Enter wrong data and press Login & Error message\\
+Add secretary & Fill all fields and press Add & Secretary appears in the table\\
+Delete trainer with courses & Load the trainer and press Delete & Deletion is refused\\
+Delete course with registrations & Load the course and press Delete & Deletion is refused\\
+Duplicate registration & Register the same trainee twice & Second attempt is refused\\
+Second group, same course & Assign an assigned trainee again & Assignment is refused\\
+Payment over balance & Enter an amount above the remaining & Payment is refused\\
+Full payment & Pay the remaining amount & Remaining becomes 0\\
+\end{tabularx}
+
+All test cases passed.
+
+\section{Technologies}
+\begin{itemize}
+\item C\# and .NET 10 (Windows Forms)
+\item Entity Framework Core 10
+\item SQL Server Express and SSMS
+\item Visual Studio, Git and GitHub
+\end{itemize}
+
+\section{Conclusion}
+TCMS covers the main work of a training center for both the Admin and the Secretary. The project applies inheritance, entity relationships, LINQ and Entity Framework Core in a working desktop application.
+\end{document}

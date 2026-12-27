@@ -47,7 +47,7 @@
             cmbCourse.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbCourse.FormattingEnabled = true;
             cmbCourse.Location = new Point(752, 96);
-            cmbCourse.Margin = new Padding(4, 4, 4, 4);
+            cmbCourse.Margin = new Padding(4);
             cmbCourse.Name = "cmbCourse";
             cmbCourse.Size = new Size(198, 33);
             cmbCourse.TabIndex = 0;
@@ -59,7 +59,7 @@
             btnUnassigned.Font = new Font("Segoe UI", 10.8F);
             btnUnassigned.ForeColor = Color.Black;
             btnUnassigned.Location = new Point(752, 188);
-            btnUnassigned.Margin = new Padding(4, 4, 4, 4);
+            btnUnassigned.Margin = new Padding(4);
             btnUnassigned.Name = "btnUnassigned";
             btnUnassigned.Size = new Size(188, 36);
             btnUnassigned.TabIndex = 1;
@@ -72,7 +72,7 @@
             dgvAllocation.BackgroundColor = Color.White;
             dgvAllocation.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvAllocation.Location = new Point(32, 55);
-            dgvAllocation.Margin = new Padding(4, 4, 4, 4);
+            dgvAllocation.Margin = new Padding(4);
             dgvAllocation.Name = "dgvAllocation";
             dgvAllocation.RowHeadersWidth = 51;
             dgvAllocation.Size = new Size(659, 575);
@@ -81,7 +81,7 @@
             // txtTraineeId
             // 
             txtTraineeId.Location = new Point(823, 266);
-            txtTraineeId.Margin = new Padding(4, 4, 4, 4);
+            txtTraineeId.Margin = new Padding(4);
             txtTraineeId.Name = "txtTraineeId";
             txtTraineeId.Size = new Size(198, 31);
             txtTraineeId.TabIndex = 3;
@@ -89,7 +89,7 @@
             // txtGroupId
             // 
             txtGroupId.Location = new Point(823, 321);
-            txtGroupId.Margin = new Padding(4, 4, 4, 4);
+            txtGroupId.Margin = new Padding(4);
             txtGroupId.Name = "txtGroupId";
             txtGroupId.Size = new Size(198, 31);
             txtGroupId.TabIndex = 4;
@@ -121,7 +121,7 @@
             btnAssign.Font = new Font("Segoe UI", 10.8F);
             btnAssign.ForeColor = Color.Black;
             btnAssign.Location = new Point(769, 414);
-            btnAssign.Margin = new Padding(4, 4, 4, 4);
+            btnAssign.Margin = new Padding(4);
             btnAssign.Name = "btnAssign";
             btnAssign.Size = new Size(118, 36);
             btnAssign.TabIndex = 7;
@@ -136,7 +136,7 @@
             btnRemove.Font = new Font("Segoe UI", 10.8F);
             btnRemove.ForeColor = Color.Black;
             btnRemove.Location = new Point(932, 414);
-            btnRemove.Margin = new Padding(4, 4, 4, 4);
+            btnRemove.Margin = new Padding(4);
             btnRemove.Name = "btnRemove";
             btnRemove.Size = new Size(118, 38);
             btnRemove.TabIndex = 8;
@@ -151,7 +151,7 @@
             btnGroupTrainees.Font = new Font("Segoe UI", 10.8F);
             btnGroupTrainees.ForeColor = Color.Black;
             btnGroupTrainees.Location = new Point(806, 484);
-            btnGroupTrainees.Margin = new Padding(4, 4, 4, 4);
+            btnGroupTrainees.Margin = new Padding(4);
             btnGroupTrainees.Name = "btnGroupTrainees";
             btnGroupTrainees.Size = new Size(215, 36);
             btnGroupTrainees.TabIndex = 9;
@@ -166,7 +166,7 @@
             btnTraineeGroups.Font = new Font("Segoe UI", 10.8F);
             btnTraineeGroups.ForeColor = Color.Black;
             btnTraineeGroups.Location = new Point(806, 544);
-            btnTraineeGroups.Margin = new Padding(4, 4, 4, 4);
+            btnTraineeGroups.Margin = new Padding(4);
             btnTraineeGroups.Name = "btnTraineeGroups";
             btnTraineeGroups.Size = new Size(215, 38);
             btnTraineeGroups.TabIndex = 10;
@@ -191,9 +191,9 @@
             Controls.Add(btnUnassigned);
             Controls.Add(cmbCourse);
             Font = new Font("Segoe UI", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Margin = new Padding(4, 4, 4, 4);
+            Margin = new Padding(4);
             Name = "AllocationForm";
-            Text = "AllocationForm";
+            Text = "Allocation";
             Load += AllocationForm_Load;
             ((System.ComponentModel.ISupportInitialize)dgvAllocation).EndInit();
             ResumeLayout(false);

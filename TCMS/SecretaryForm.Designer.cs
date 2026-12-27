@@ -132,6 +132,7 @@
             Controls.Add(btnLogout);
             Name = "SecretaryForm";
             Text = "Secretary";
+            Load += SecretaryForm_Load;
             ResumeLayout(false);
         }
 
